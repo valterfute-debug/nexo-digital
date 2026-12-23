@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nexo Digital • Sites e cardápios em São José dos Campos</title>
+    <meta
+      name="description"
+      content="Portfólio de Valter Lucas em São José dos Campos. Explore 30 conceitos interativos e três projetos de sites."
+    />
+    <link
+      rel="preload"
+      href="assets/space-grotesk.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#"
+        ><svg viewBox="0 0 42 38" fill="none" stroke="#6043ef" stroke-width="8">
+          <path d="M5 37V6Q5 0 10 6L32 32Q37 38 37 32V1" /></svg
+        >nexo digital</a
+      >
+      <nav>
+        <a href="#galeria">Galeria</a><a href="#projetos">Projetos</a
+        ><a href="#modelos">Efeitos</a><a href="#servicos">Benefícios</a
+        ><a href="#sobre">Quem sou</a>
+      </nav>
+      <a class="btn" id="topo">Orçamento →</a
+      ><button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="enter">
+          <div class="tag">Estúdio digital • São José dos Campos</div>
+          <h1>Seu negócio<br />em outra<br /><em>dimensão.</em></h1>
+          <p>
+            Crio sites para vender produtos, agendar serviços e receber pedidos.
+            Explore 30 ideias interativas e escolha o que faz sentido para o seu
+            negócio.
+          </p>
+          <div class="actions">
+            <a class="btn purple" href="#galeria">Ver 30 ideias ↓</a
+            ><a class="btn ghost" href="#modelos">Testar efeitos →</a>
+          </div>
+        </div>
+        <div class="scene">
+          <span class="cross">+</span><span class="cross">+</span
+          ><canvas
+            width="600"
+            height="600"
+            tabindex="0"
+            aria-label="Escultura 3D. Arraste ou use as setas para girar."
+          ></canvas>
+          <div class="ctrl">
+            Arraste para girar <button id="pause"></button
+            ><button class="dot active" aria-label="Violeta"></button
+            ><button
+              class="dot"
+              aria-label="Azul"
+              style="background: #188acf"
+            ></button
+            ><button
+              class="dot"
+              aria-label="Coral"
+              style="background: #ff5954"
+            ></button>
+          </div>
+        </div>
+      </section>
+      <section id="galeria">
+        <div class="tag">30 conceitos interativos</div>
+        <h2>Qual ideia combina com você<em>?</em></h2>
+        <p>
+          Abra um modelo para experimentar. Salve os que gostar e combine ideias
+          de diferentes negócios no seu orçamento.
+        </p>
+        <div class="tools">
+          <input
+            id="searchbox"
+            type="search"
+            placeholder="Buscar por ramo ou recurso"
+            aria-label="Buscar por ramo ou recurso"
+          /><button id="favOnly">♡ Favoritos (0)</button
+          ><a class="btn purple" id="brief" hidden>Orçar seleção →</a>
+        </div>
+        <div id="filters"></div>
+        <div id="matches" role="status"></div>
+        <div id="collection"></div>
+        <div id="empty" hidden>
+          Nenhuma referência aqui ainda.
+          <button id="reset">Ver todos os modelos</button>
+        </div>
+        <button class="btn ghost" id="more">Mostrar mais</button>
+      </section>
+      <section id="projetos">
+        <div class="row">
+          <h2>Projetos completos<em>.</em></h2>
+          <span class="small"
+            >Três sites conceituais para explorar do início ao fim.</span
+          >
+        </div>
+        <div class="grid" id="cards"></div>
+      </section>
+      <section id="modelos">
+        <div class="row">
+          <h2>E se a página se movesse<em>?</em></h2>
+          <span class="small"
+            >Teste inclinação 3D, reflexo e zoom. Combine os efeitos em uma
+            mesma tela.</span
+          >
+        </div>
+        <div class="switch">
+          <button>Restaurante</button><button>Confeitaria</button
+          ><button>Serviços</button>
+        </div>
+        <div class="lab">
+          <div class="mock">
+            <div class="copy">
+              <b id="brand"></b><strong id="headline"></strong
+              ><span id="sample"></span>
+            </div>
+            <img id="photo" alt="" />
+          </div>
+          <aside>
+            <h3 id="styleName"></h3>
+            <p id="idea"></p>
+            <div>
+              <button class="fx">Inclinação 3D</button
+              ><button class="fx">Reflexo</button
+              ><button class="fx">Zoom suave</button>
+            </div>
+            <a id="custom" class="btn purple">Quero esse estilo →</a>
+          </aside>
+        </div>
+      </section>
+      <section id="servicos">
+        <h2>Como um site ajuda a vender<em>?</em></h2>
+        <div class="grid">
+          <article>
+            <em>01 / Descoberta</em>
+            <h3>Mostre o que você faz</h3>
+            <p>
+              Quem chega pelo Instagram encontra fotos, exemplos de trabalhos e
+              informações sobre a região atendida em um só link.
+            </p>
+          </article>
+          <article>
+            <em>02 / Escolha</em>
+            <h3>Responda antes do contato</h3>
+            <p>
+              Com tamanhos, sabores, preços e uma prévia em 3D, o cliente pode
+              comparar opções sem esperar uma resposta no chat.
+            </p>
+          </article>
+          <article>
+            <em>03 / Pedido</em>
+            <h3>Receba os detalhes juntos</h3>
+            <p>
+              O carrinho prepara uma mensagem com itens, quantidades e
+              observações. Você recebe o pedido no WhatsApp e confirma a
+              entrega.
+            </p>
+          </article>
+        </div>
+        <details>
+          <summary style="cursor: pointer; font: 20px N">
+            O que posso incluir no meu site?
+          </summary>
+          <p>
+            Catálogo com filtros, personalização de produtos, mapa, galeria de
+            obras, formulário de orçamento e integração com WhatsApp. Também
+            posso cuidar das mudanças de preços, fotos e promoções com
+            manutenção mensal.
+          </p>
+        </details>
+      </section>
+      <section class="about" id="sobre">
+        <div>
+          <div class="tag">Quem está por trás da Nexo</div>
+          <h2>Oi, sou o Valter<em>.</em></h2>
+        </div>
+        <p>
+          Sou Valter Lucas Garcia de Lima, estudante de tecnologia no Inteli e
+          criador da Nexo Digital. Gosto de pensar nos pequenos detalhes de uma
+          compra. Quando alguém escolhe dois sabores de pizza, por exemplo,
+          quero que consiga ver como ela vai ficar antes de pedir. É esse tipo
+          de experiência que quero criar para o seu negócio.
+        </p>
+      </section>
+      <section id="contato">
+        <h2>Vamos conversar?</h2>
+        <p>
+          Conte o que você vende e o que gostaria de facilitar para seus
+          clientes.
+        </p>
+        <div class="row">
+          <a class="btn purple" id="zap">WhatsApp · (12) 98296-5107 →</a
+          ><a href="mailto:valter.fute@gmail.com">valter.fute@gmail.com →</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      Nexo Digital · São José dos Campos, SP<a href="#">Voltar ao topo ↑</a>
+    </footer>
+    <dialog>
+      <div class="row">
+        <strong id="titleDemo"></strong
+        ><a id="quote" class="btn" target="_blank" rel="noopener"
+          >Quero um assim →</a
+        ><button aria-label="Fechar" onclick="dlg.close()">×</button>
+      </div>
+      <iframe
+        sandbox="allow-scripts"
+        title="Demonstração sem envio de pedidos"
+      ></iframe>
+    </dialog>
+    <dialog id="experience" aria-labelledby="exName">
+      <div class="exTop">
+        <strong id="exName"></strong
+        ><button id="exitEx" aria-label="Fechar">×</button>
+      </div>
+      <div class="exBody">
+        <div>
+          <div id="stageBox"></div>
+          <div class="pag">
+            <button id="prevEx">← Anterior</button><span id="counter"></span
+            ><button id="nextEx">Próximo →</button>
+          </div>
+        </div>
+        <div id="panel">
+          <div class="tag">Demonstração fictícia</div>
+          <h3 id="feature"></h3>
+          <p id="guide"></p>
+          <div id="options"></div>
+          <div id="special"></div>
+          <output id="answer" aria-live="polite"></output
+          ><button id="saveEx"></button
+          ><a class="btn purple" id="requestEx">Pedir este estilo →</a
+          ><small
+            >Valores ilustrativos. Nenhum pedido ou reserva é enviado.</small
+          >
+        </div>
+      </div>
+    </dialog>
+    <script defer src="js/site.js"></script>
+    <script defer src="js/catalogo.js"></script>
+    <script defer src="js/galeria.js"></script>
+    <script defer src="js/escultura.js"></script>
+  </body>
+</html>
